@@ -1,0 +1,5 @@
+2026-12-05T00:00 gateway: TLS certificate for api.example.com expired
+2026-12-05T00:02 client: x509 certificate has expired, all HTTPS requests fail
+2026-12-05T00:27 oncall: alerted by customer support ticket
+2026-12-05T00:45 oncall: issued new certificate and reloaded gateway
+2026-12-05T00:48 monitoring: success rate 100%

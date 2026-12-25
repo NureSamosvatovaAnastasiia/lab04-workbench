@@ -1,0 +1,5 @@
+2026-12-03T02:10 monitoring: disk usage 91% on db-01
+2026-12-03T02:41 db: ERROR could not write to file: No space left on device
+2026-12-03T02:43 api: writes failing, HTTP 500 rate 60%
+2026-12-03T02:58 oncall: found unrotated app logs 120GB, moved to archive
+2026-12-03T03:04 db: writes restored

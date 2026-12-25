@@ -1,0 +1,5 @@
+2026-12-15T10:11 infra: DNS record change applied
+2026-12-15T10:16 api: getaddrinfo ENOTFOUND cache.internal
+2026-12-15T10:18 monitoring: latency p95 6s, cache hit rate 0%
+2026-12-15T10:33 oncall: reverted DNS record
+2026-12-15T10:38 monitoring: cache hit rate recovering, 82%

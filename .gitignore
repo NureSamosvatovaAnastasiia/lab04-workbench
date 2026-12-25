@@ -1,0 +1,6 @@
+.env
+.venv/
+workbench.db
+chroma_data/
+__pycache__/
+.pytest_cache/

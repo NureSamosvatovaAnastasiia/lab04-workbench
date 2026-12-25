@@ -1,0 +1,5 @@
+2026-12-01T14:02 monitoring: api p95 latency 4.8s
+2026-12-01T14:05 db: connection pool exhausted (100/100)
+2026-12-01T14:07 api: HTTP 503 rate 35%
+2026-12-01T14:19 oncall: restarted api pods, pool size 100 -> 150
+2026-12-01T14:24 monitoring: error rate 0.2%

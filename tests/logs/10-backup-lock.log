@@ -1,0 +1,5 @@
+2026-12-20T03:00 cron: full backup started on primary db
+2026-12-20T03:06 db: query waiting on lock for 300s
+2026-12-20T03:11 monitoring: order API p95 latency 9s
+2026-12-20T03:25 oncall: cancelled backup job
+2026-12-20T03:28 monitoring: latency 250ms

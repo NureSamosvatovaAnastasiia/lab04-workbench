@@ -1,0 +1,5 @@
+2026-12-09T16:00 ci: deploy checkout v5.1
+2026-12-09T16:03 checkout: KeyError 'currency' in order handler
+2026-12-09T16:05 monitoring: checkout error rate 22%
+2026-12-09T16:14 oncall: rollback to v5.0 started
+2026-12-09T16:18 monitoring: error rate 0.1%

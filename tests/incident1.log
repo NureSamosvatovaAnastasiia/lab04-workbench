@@ -1,0 +1,9 @@
+2026-12-18 09:00:12 ci: deploy of payments-api v4.1 started
+2026-12-18 09:04:40 ci: deploy of payments-api v4.1 finished
+2026-12-18 09:09:03 payments-api: WARN db connection pool usage 90%
+2026-12-18 09:12:45 payments-api: ERROR timeout acquiring db connection
+2026-12-18 09:15:00 monitoring: ALERT checkout 5xx rate 37%
+2026-12-18 09:18:30 on-call: incident acknowledged, investigating
+2026-12-18 09:31:10 on-call: rollback to v4.0 started
+2026-12-18 09:36:55 payments-api: db connection pool usage 35%
+2026-12-18 09:40:00 monitoring: 5xx rate back to 0.2%

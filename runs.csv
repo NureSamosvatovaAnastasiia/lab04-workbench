@@ -1,0 +1,51 @@
+id,created,kind,request,seconds,llm_calls,status,rating,steps
+15,2026-12-25 13:18:09,team,"2026-12-20T03:00 cron: full backup started on primary db
+2026-12-20T03:06 db: query waiting on lock for 300s
+2026-12-20T03:11 monitoring: order API p95 latency 9s
+2026-12-20T03:25 oncall: cancelled ba",7.82,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+14,2026-12-25 13:07:13,team,"2026-12-18T12:00 marketing: promo email sent
+2026-12-18T12:04 monitoring: requests x6 over baseline
+2026-12-18T12:07 api: CPU 98% on all pods, HTTP 504 rate 12%
+2026-12-18T12:15 oncall: scaled api fro",18.85,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""impact_analyst"", ""root_cause_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+13,2026-12-25 13:05:47,team,"2026-12-15T10:11 infra: DNS record change applied
+2026-12-15T10:16 api: getaddrinfo ENOTFOUND cache.internal
+2026-12-15T10:18 monitoring: latency p95 6s, cache hit rate 0%
+2026-12-15T10:33 oncall: rev",12.19,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""impact_analyst"", ""root_cause_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+12,2026-12-25 13:04:54,team,"2026-12-13T07:15 queue: consumer lag 10k messages
+2026-12-13T07:40 monitoring: notification delay 20 min
+2026-12-13T07:52 consumer: poison message id=4471 causes repeated crash
+2026-12-13T08:05 oncall",8.72,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""impact_analyst"", ""root_cause_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+11,2026-12-25 12:53:15,team,"2026-12-11T18:20 payments: provider timeout after 30s
+2026-12-11T18:22 monitoring: failed payments 48%
+2026-12-11T18:30 oncall: provider status page reports outage
+2026-12-11T18:35 oncall: enabled fal",7.94,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+10,2026-12-25 12:51:41,team,"2026-12-09T16:00 ci: deploy checkout v5.1
+2026-12-09T16:03 checkout: KeyError 'currency' in order handler
+2026-12-09T16:05 monitoring: checkout error rate 22%
+2026-12-09T16:14 oncall: rollback to v5.0",14.41,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+9,2026-12-25 12:51:02,team,"2026-12-09T16:00 ci: deploy checkout v5.1
+2026-12-09T16:03 checkout: KeyError 'currency' in order handler
+2026-12-09T16:05 monitoring: checkout error rate 22%
+2026-12-09T16:14 oncall: rollback to v5.0",13.22,3,error: ServerError,,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer""]"
+8,2026-12-25 12:48:03,team,"2026-12-07T09:00 deploy: report-service v2.4 released
+2026-12-07T11:30 monitoring: memory 85% and growing on report-service
+2026-12-07T12:12 k8s: pod OOMKilled, restart 1
+2026-12-07T12:40 k8s: pod OOM",9.23,5,approved,0,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""impact_analyst"", ""root_cause_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+7,2026-12-25 12:26:10,team,"2026-12-05T00:00 gateway: TLS certificate for api.example.com expired
+2026-12-05T00:02 client: x509 certificate has expired, all HTTPS requests fail
+2026-12-05T00:27 oncall: alerted by customer suppor",10.41,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+6,2026-12-25 12:23:31,team,"2026-12-03T02:10 monitoring: disk usage 91% on db-01
+2026-12-03T02:41 db: ERROR could not write to file: No space left on device
+2026-12-03T02:43 api: writes failing, HTTP 500 rate 60%
+2026-12-03T02:5",6.84,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+5,2026-12-25 12:14:39,team,"2026-12-01T14:02 monitoring: api p95 latency 4.8s
+2026-12-01T14:05 db: connection pool exhausted (100/100)
+2026-12-01T14:07 api: HTTP 503 rate 35%
+2026-12-01T14:19 oncall: restarted api pods, pool siz",14.03,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+4,2026-12-25 11:15:00,team,"2026-12-18 09:00:12 ci: deploy of payments-api v4.1 started
+2026-12-18 09:04:40 ci: deploy of payments-api v4.1 finished
+2026-12-18 09:09:03 payments-api: WARN db connection pool usage 90%
+2026-12-18 ",18.19,5,approved,1,"[""intake"", ""kb_context"", ""timeline_builder"", ""timeline_check"", ""root_cause_analyst"", ""impact_analyst"", ""analysis"", ""postmortem_writer"", ""action_check"", ""reviewer"", ""gate"", ""publish""]"
+3,2026-12-25 11:13:23,chat,Які основні принципи SOLID та як вони допомагають покращити якість коду?,1.24,1,ok,,[]
+2,2026-12-25 11:13:20,chat,Які основні принципи SOLID та як вони допомагають покращити якість коду?,4.07,1,ok,,[]
+1,2026-12-25 11:13:16,chat,Які основні принципи SOLID та як вони допомагають покращити якість коду?,5.02,1,ok,,[]

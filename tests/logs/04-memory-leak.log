@@ -1,0 +1,6 @@
+2026-12-07T09:00 deploy: report-service v2.4 released
+2026-12-07T11:30 monitoring: memory 85% and growing on report-service
+2026-12-07T12:12 k8s: pod OOMKilled, restart 1
+2026-12-07T12:40 k8s: pod OOMKilled, restart 4
+2026-12-07T13:05 oncall: rolled back to v2.3
+2026-12-07T13:30 monitoring: memory stable at 40%

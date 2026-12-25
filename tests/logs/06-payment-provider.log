@@ -1,0 +1,6 @@
+2026-12-11T18:20 payments: provider timeout after 30s
+2026-12-11T18:22 monitoring: failed payments 48%
+2026-12-11T18:30 oncall: provider status page reports outage
+2026-12-11T18:35 oncall: enabled fallback provider
+2026-12-11T18:41 monitoring: failed payments 3%
+2026-12-11T19:50 payments: primary provider recovered

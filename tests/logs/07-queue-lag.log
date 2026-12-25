@@ -1,0 +1,5 @@
+2026-12-13T07:15 queue: consumer lag 10k messages
+2026-12-13T07:40 monitoring: notification delay 20 min
+2026-12-13T07:52 consumer: poison message id=4471 causes repeated crash
+2026-12-13T08:05 oncall: moved message to dead-letter queue
+2026-12-13T08:30 queue: lag 0
